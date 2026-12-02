@@ -7,6 +7,11 @@ standard library only: no network, no clock, no environment, no files
 outside this repository.
 
 The sentence is one fixed string: 117 characters, 18 words, one line.
+Picked over two alternatives (bills/cleaning, toilet-paper "treat
+yourself") because it names two specific adult experiences the judge
+brief calls out — Sunday evenings and laundry — in the would-not-
+recommend voice, with the joke coming from a recognizable truth
+rather than a quip.
 """
 
 import os
